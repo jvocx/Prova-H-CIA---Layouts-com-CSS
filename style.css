@@ -1,0 +1,27 @@
+body {
+    border: 1px solid red;
+    display: flex;
+    width: 100vh;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+}
+
+header {
+    border: 1px solid black;
+    width: 50vh;
+    height: 50vh;
+}
+
+main {
+    border: 1px solid blue;
+    width: 50vh;
+    height: 50vh;
+}
+
+footer {
+    border: 1px solid green;
+    width: 50vh;
+    height: 50vh;
+}
